@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Beauty Of Beaches</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="north.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- header aur visitor count box -->
+  <header>
+    <img src="./images/logo.jpg" alt="logo">
+    <h1>Beauty Of Beaches</h1>
+    <div id="visitorBox">Visitors: 0</div>
+  </header>
+
+  <!-- nav menu -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+
+      <!-- zones dropdown menu -->
+      <li class="dropdown">
+        <a class="dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Beaches (Zones)
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="north.html">North Zone</a></li>
+          <li><a class="dropdown-item" href="south.html">South Zone</a></li>
+          <li><a class="dropdown-item" href="east.html">East Zone</a></li>
+          <li><a class="dropdown-item" href="west.html">West Zone</a></li>
+        </ul>
+      </li>
+
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#queries">Queries</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+      <li><a href="#sitemap">Site Map</a></li>
+    </ul>
+  </nav>
+
+  <h2 class="title">North Zone Beaches</h2>
+
+  <!-- north zone beach cards -->
+  <section class="beachlist">
+    <!-- card 1: navagio -->
+    <div class="beachbox">
+      <img src="./images/northbeach1.jpg" alt="Navagio Beach">
+      <h3>Navagio Beach</h3>
+      <p class="place">Location: Zakynthos, Greece</p>
+      <p class="short-desc">
+        Navagio Beach is one of the most photographed beaches in the world, located on Zakynthos Island in Greece. Also known as Shipwreck Beach, it features crystal-clear turquoise water, tall white limestone cliffs, and a famous shipwreck resting on soft white sand.
+      </p>
+      <a href="./north-zone-beaches/navagio-beach.html" class="see-more-btn">See More</a>
+    </div>
+
+    <!-- card 2: praia da marinha -->
+    <div class="beachbox">
+      <img src="./images/northbeach2.jpg" alt="Praia da Marinha">
+      <h3>Praia da Marinha</h3>
+      <p class="place">Location: Algarve, Portugal</p>
+      <p class="short-desc">
+        Praia da Marinha is a famous beach in southern Portugal's Algarve region. Known for its golden-orange cliffs, natural rock arches, and calm clear waters, it is one of Europe's top spots for swimming, snorkelling, and coastal walks.
+      </p>
+      <a href="./north-zone-beaches/praia-da-marinha.html" class="see-more-btn">See More</a>
+    </div>
+
+    <!-- card 3: miami beach -->
+    <div class="beachbox">
+      <img src="./images/northbeach3.jpg" alt="Miami Beach">
+      <h3>Miami Beach</h3>
+      <p class="place">Location: Florida, USA</p>
+      <p class="short-desc">
+        Miami Beach lies between the Atlantic Ocean and Biscayne Bay in Florida. Famous for its soft white sand, colorful lifeguard towers, Art Deco buildings along Ocean Drive, and vibrant cafes, it attracts visitors from across the globe.
+      </p>
+      <a href="./north-zone-beaches/miami-beach.html" class="see-more-btn">See More</a>
+    </div>
+  </section>
+
+  <!-- bus aur flights ads -->
+  <section class="adsection">
+    <div class="adbox">
+      <img src="./images/bus.jpg" alt="bus">
+      <h3>Travel By Bus</h3>
+      <p>Comfortable bus services to every beach.</p>
+      <a href="#">Book Now</a>
+    </div>
+    <div class="adbox">
+      <img src="./images/airplane.jpg" alt="flight">
+      <h3>Travel By Flight</h3>
+      <p>Book flights and reach your beach quickly.</p>
+      <a href="#">Book Now</a>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer>
+    <div class="footer-grid">
+      <!-- col 1: brand info -->
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-umbrella-beach"></i> Beauty Of Beaches</h3>
+        <p>Exploring famous beaches across North, South, East, and West zones with travel guides and route info.</p>
+        <p><i class="fa-solid fa-location-dot"></i> Karachi, Pakistan</p>
+        <p><i class="fa-solid fa-envelope"></i> info@beautyofbeaches.com</p>
+        <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+      </div>
+
+      <!-- col 2: quick links -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+          <li><a href="north.html"><i class="fa-solid fa-angle-right"></i> North Zone</a></li>
+          <li><a href="south.html"><i class="fa-solid fa-angle-right"></i> South Zone</a></li>
+          <li><a href="east.html"><i class="fa-solid fa-angle-right"></i> East Zone</a></li>
+          <li><a href="west.html"><i class="fa-solid fa-angle-right"></i> West Zone</a></li>
+          <li><a href="#gallery"><i class="fa-solid fa-angle-right"></i> Gallery</a></li>
+          <li><a href="#sitemap"><i class="fa-solid fa-angle-right"></i> Site Map</a></li>
+        </ul>
+      </div>
+
+      <!-- col 3: social media -->
+      <div class="footer-col">
+        <h4>Connect With Us</h4>
+        <p>Follow us on social media for coastal updates and travel tips:</p>
+        <div class="social-icons">
+          <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="fb">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="ig">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://whatsapp.com" target="_blank" aria-label="WhatsApp" class="wa">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a href="https://youtube.com" target="_blank" aria-label="YouTube" class="yt">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Beauty Of Beaches. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- neeche chalne wali ticker bar -->
+  <div id="tickerBar">
+    <p class="ticker-content">
+      Welcome to Beauty Of Beaches &nbsp;|&nbsp; North, South, East &amp; West Coastal Guide &nbsp;|&nbsp; Date, Time
+      &amp; Geolocation will display here via JavaScript
+    </p>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

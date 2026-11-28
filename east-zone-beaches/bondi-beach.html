@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bondi Beach - Beauty Of Beaches</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    /* detail page styling */
+    .detail-page {
+      max-width: 1100px;
+      margin: 25px auto 40px auto;
+      padding: 0 20px;
+    }
+
+    .big-beach-pic {
+      width: 100%;
+      height: 550px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 25px;
+      display: block;
+    }
+
+    .detail-page h2 {
+      color: #0a5c8a;
+      margin-bottom: 15px;
+      font-size: 30px;
+    }
+
+    .detail-page p {
+      font-size: 16px;
+      line-height: 1.85;
+      color: #123;
+      margin-bottom: 18px;
+      text-align: justify;
+    }
+
+    /* back button */
+    .back-link {
+      display: inline-block;
+      margin-top: 10px;
+      margin-bottom: 20px;
+      padding: 10px 18px;
+      background-color: #0a5c8a;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .back-link:hover {
+      background-color: #f2a900;
+      color: black;
+    }
+
+    /* mobile screen ke liye */
+    @media (max-width: 800px) {
+      .big-beach-pic {
+        height: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- header aur visitor box -->
+  <header>
+    <img src="../images/logo.jpg" alt="logo">
+    <h1>Beauty Of Beaches</h1>
+    <div id="visitorBox">Visitors: 0</div>
+  </header>
+
+  <!-- nav menu -->
+  <nav>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li class="dropdown">
+        <a class="dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Beaches (Zones)
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="../north.html">North Zone</a></li>
+          <li><a class="dropdown-item" href="../south.html">South Zone</a></li>
+          <li><a class="dropdown-item" href="../east.html">East Zone</a></li>
+          <li><a class="dropdown-item" href="../west.html">West Zone</a></li>
+        </ul>
+      </li>
+      <li><a href="../index.html#gallery">Gallery</a></li>
+      <li><a href="../index.html#about">About Us</a></li>
+      <li><a href="../index.html#queries">Queries</a></li>
+      <li><a href="../index.html#contact">Contact Us</a></li>
+      <li><a href="../index.html#sitemap">Site Map</a></li>
+    </ul>
+  </nav>
+
+  <!-- bari pic aur full detail -->
+  <main class="detail-page">
+    <img src="../images/eastbeach1.jpg" alt="Bondi Beach" class="big-beach-pic">
+
+    <h2>Bondi Beach (Sydney, Australia)</h2>
+
+    <p>Bondi Beach is one of Australia's most famous and energetic coastal destinations, situated in the eastern suburbs of Sydney along the Tasman Sea. Spanning roughly one kilometer in a gentle crescent of soft golden sand, it sits only a short ride from central Sydney. Because of its easy access and lively atmosphere, it attracts swimmers, surfers, walkers, and travelers throughout the year.</p>
+
+    <p>Surfing culture is a major part of Bondi's identity, drawing both beginners taking lessons and experienced riders looking for rolling waves. The bay has a long history of beach safety and surf lifesaving, with clearly marked swimming areas and patrol flags. Swimmers are encouraged to stay strictly between the red and yellow flags because rips and shifting swells can occur along open ocean beaches.</p>
+
+    <p>At the southern end of the beach sits the famous Bondi Icebergs ocean pool, a seawater lap pool built right beside the crashing surf. Waves regularly wash over the pool edge, creating a dramatic view where calm lap swimming meets open ocean energy. Nearby grassy parklands and beachfront paths give visitors plenty of space to rest or stretch.</p>
+
+    <p>One of the best ways to experience the coastline around Bondi is the scenic cliff-top walk toward Bronte and Coogee. Winding along sandstone headlands and coastal reserves, the trail offers wide views of bays, rock ledges, and ocean cliffs. Many locals and visitors walk or jog along this path in the morning or late afternoon for fresh sea air and coastal scenery.</p>
+
+    <p>The streets just behind Bondi Beach are packed with cafes, bakeries, surf shops, and casual eateries. Brunch culture, fresh coffee, smoothie bowls, and laid-back coastal dining define the neighborhood rhythm. Whether coming straight off the sand or stopping by after a coastal walk, food and drink options are steps away.</p>
+
+    <p>Throughout the year, Bondi also hosts community gatherings, fitness groups, and outdoor cultural events. Seasonal displays and local festivals bring extra color to the promenade and parklands. Even on an ordinary day, watching surfers, walkers, and beachgoers gives the shoreline a lively sense of motion.</p>
+
+    <p>Weather in Sydney allows beach visits across much of the year, though conditions shift noticeably by season. Late spring through summer brings warmer temperatures, longer daylight hours, and busier beaches, while autumn and spring offer milder warmth and fewer crowds. Ocean temperatures are warmest in late summer and cooler during winter months.</p>
+
+    <p>Practical preparation helps make a visit to Bondi smooth and comfortable in any season. High-SPF sunscreen, sunglasses, a sun hat, water, and a towel are essential under bright Australian sun. Checking surf conditions and following lifeguard guidance keeps time in the water safe.</p>
+
+    <p>Combining golden sand, active surf culture, cliff-top coastal walks, and vibrant neighborhood cafes, Bondi Beach captures the spirit of eastern Sydney. It stands out as an energetic, iconic highlight of the East Zone.</p>
+
+    <a href="../east.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to East Zone</a>
+  </main>
+
+  <!-- footer -->
+  <footer>
+    <div class="footer-grid">
+      <!-- col 1: brand info -->
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-umbrella-beach"></i> Beauty Of Beaches</h3>
+        <p>Exploring famous beaches across North, South, East, and West zones with travel guides and route info.</p>
+        <p><i class="fa-solid fa-location-dot"></i> Karachi, Pakistan</p>
+        <p><i class="fa-solid fa-envelope"></i> info@beautyofbeaches.com</p>
+        <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+      </div>
+
+      <!-- col 2: quick links -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="../index.html"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+          <li><a href="../north.html"><i class="fa-solid fa-angle-right"></i> North Zone</a></li>
+          <li><a href="../south.html"><i class="fa-solid fa-angle-right"></i> South Zone</a></li>
+          <li><a href="../east.html"><i class="fa-solid fa-angle-right"></i> East Zone</a></li>
+          <li><a href="../west.html"><i class="fa-solid fa-angle-right"></i> West Zone</a></li>
+          <li><a href="../index.html#gallery"><i class="fa-solid fa-angle-right"></i> Gallery</a></li>
+          <li><a href="../index.html#sitemap"><i class="fa-solid fa-angle-right"></i> Site Map</a></li>
+        </ul>
+      </div>
+
+      <!-- col 3: social links -->
+      <div class="footer-col">
+        <h4>Connect With Us</h4>
+        <p>Follow us on social media for coastal updates and travel tips:</p>
+        <div class="social-icons">
+          <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="fb">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="ig">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://whatsapp.com" target="_blank" aria-label="WhatsApp" class="wa">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a href="https://youtube.com" target="_blank" aria-label="YouTube" class="yt">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Beauty Of Beaches. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- neeche chalne wali ticker bar -->
+  <div id="tickerBar">
+    <p class="ticker-content">
+      Welcome to Beauty Of Beaches &nbsp;|&nbsp; North, South, East &amp; West Coastal Guide &nbsp;|&nbsp; Date, Time &amp; Geolocation will display here via JavaScript
+    </p>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+/* beach cards ka container */
+.beachlist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 10px 20px 30px 20px;
+}
+
+/* har beach ka card */
+.beachbox {
+  width: calc(33.33% - 14px);
+  background-color: white;
+  border: 1px solid #b9dcee;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.beachbox img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.beachbox h3 {
+  margin: 10px 0 5px 0;
+  color: #0a5c8a;
+}
+
+.beachbox p {
+  line-height: 1.6;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.place {
+  color: #556;
+  font-weight: bold;
+}
+
+.short-desc {
+  color: #334;
+  margin-bottom: 14px;
+}
+
+/* see more button */
+.see-more-btn {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 8px 16px;
+  background-color: #0a5c8a;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.see-more-btn:hover {
+  background-color: #f2a900;
+  color: black;
+}
+
+/* choti screen ke liye */
+@media (max-width: 800px) {
+  .beachbox {
+    width: 100%;
+  }
+}
