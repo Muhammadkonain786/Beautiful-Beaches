@@ -1,0 +1,223 @@
+/* queries page main container */
+.queries-wrapper {
+  max-width: 1200px;
+  margin: 20px auto 50px auto;
+  padding: 0 20px;
+}
+
+.queries-intro {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 32px auto;
+  color: #234;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* two column layout: left faqs, right form */
+.queries-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 26px;
+  align-items: start;
+  margin-bottom: 36px;
+}
+
+/* faq container box */
+.faq-box {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.faq-box h3 {
+  color: #0a5c8a;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.faq-box h3 i {
+  color: #f2a900;
+  margin-right: 8px;
+}
+
+/* bootstrap accordion styling override */
+.accordion-item {
+  border: 1px solid #d9eaf5;
+  margin-bottom: 10px;
+  border-radius: 8px !important;
+  overflow: hidden;
+}
+
+.accordion-button {
+  font-weight: bold;
+  font-size: 15px;
+  color: #0a5c8a;
+  background-color: #f5fbff;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #0a5c8a;
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+  border-color: #0a5c8a;
+}
+
+.accordion-body {
+  font-size: 15px;
+  line-height: 1.75;
+  color: #123;
+  background-color: #ffffff;
+}
+
+/* query form box */
+.query-form-box {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 25px 28px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-top: 4px solid #0a5c8a;
+}
+
+.query-form-box h3 {
+  color: #0a5c8a;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.query-form-box h3 i {
+  color: #f2a900;
+  margin-right: 8px;
+}
+
+.form-note {
+  font-size: 14px;
+  color: #456;
+  margin-bottom: 18px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+  color: #123;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #bfd7e6;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #123;
+  background-color: #fbfdff;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #0a5c8a;
+  background-color: #ffffff;
+}
+
+/* form buttons */
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.submit-btn {
+  flex: 1;
+  padding: 11px 18px;
+  background-color: #0a5c8a;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: #f2a900;
+  color: #000000;
+}
+
+.reset-btn {
+  padding: 11px 16px;
+  background-color: #e6eef3;
+  color: #234;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.reset-btn:hover {
+  background-color: #d2e0e8;
+}
+
+/* neeche 3 quick help cards */
+.help-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.help-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.help-card i {
+  font-size: 28px;
+  color: #f2a900;
+  margin-bottom: 10px;
+}
+
+.help-card h4 {
+  color: #0a5c8a;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.help-card p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #345;
+  margin: 0;
+}
+
+/* tablet screen ke liye */
+@media (max-width: 950px) {
+  .queries-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .help-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
