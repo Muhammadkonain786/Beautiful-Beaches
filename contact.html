@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact Us - Beauty Of Beaches</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- header aur visitor box -->
+  <header>
+    <img src="./images/logo.jpg" alt="logo">
+    <h1>Beauty Of Beaches</h1>
+    <div id="visitorBox">Visitors: 0</div>
+  </header>
+
+  <!-- nav menu -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+
+      <!-- zones dropdown -->
+      <li class="dropdown">
+        <a class="dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Beaches (Zones)
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="north.html">North Zone</a></li>
+          <li><a class="dropdown-item" href="south.html">South Zone</a></li>
+          <li><a class="dropdown-item" href="east.html">East Zone</a></li>
+          <li><a class="dropdown-item" href="west.html">West Zone</a></li>
+        </ul>
+      </li>
+
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="queries.html">Queries</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="index.html#sitemap">Site Map</a></li>
+    </ul>
+  </nav>
+
+  <h2 class="title">Contact Us</h2>
+
+  <main class="contact-wrapper">
+    <p class="contact-intro">
+      Want to share feedback, collaborate on coastal guides, or reach our team directly? Use the contact details or send us a message using the form below.
+    </p>
+
+    <div class="contact-grid">
+
+      <!-- left side: contact info cards -->
+      <section class="contact-info-box">
+        <h3><i class="fa-solid fa-address-book"></i> Get In Touch</h3>
+        <p class="info-lead">
+          We love hearing from travelers, photographers, and readers exploring North, South, East, and West zone beaches.
+        </p>
+
+        <div class="contact-item">
+          <div class="icon-circle"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <h4>Location</h4>
+            <p>Karachi, Sindh, Pakistan</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="icon-circle"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <h4>Email Address</h4>
+            <p>info@beautyofbeaches.com</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="icon-circle"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <h4>Phone / WhatsApp</h4>
+            <p>+92 300 1234567</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="icon-circle"><i class="fa-solid fa-clock"></i></div>
+          <div>
+            <h4>Support Hours</h4>
+            <p>Monday – Saturday: 9:00 AM – 6:00 PM (PKT)</p>
+          </div>
+        </div>
+
+        <div class="contact-social">
+          <h4>Follow Our Pages</h4>
+          <div class="social-icons">
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="fb">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="ig">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://whatsapp.com" target="_blank" aria-label="WhatsApp" class="wa">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="https://youtube.com" target="_blank" aria-label="YouTube" class="yt">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- right side: contact form -->
+      <section class="contact-form-box">
+        <h3><i class="fa-solid fa-envelope-open-text"></i> Send a Message</h3>
+        <p class="form-note">Please enter accurate details so we can reply smoothly.</p>
+
+        <form id="contactForm" action="#" method="post">
+          <div class="form-row-two">
+            <div class="form-group">
+              <label for="contactName">Your Name *</label>
+              <input type="text" id="contactName" name="contactName" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">Email Address *</label>
+              <input type="email" id="contactEmail" name="contactEmail" placeholder="you@example.com" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contactPhone">Phone Number (Optional)</label>
+            <input type="tel" id="contactPhone" name="contactPhone" placeholder="+92 3XX XXXXXXX">
+          </div>
+
+          <div class="form-group">
+            <label for="contactSubject">Subject *</label>
+            <input type="text" id="contactSubject" name="contactSubject" placeholder="e.g., Beach Guide Feedback or Partnership" required>
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">Message *</label>
+            <textarea id="contactMessage" name="contactMessage" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="send-btn"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+            <button type="reset" class="clear-btn">Reset</button>
+          </div>
+        </form>
+      </section>
+
+    </div>
+
+    <!-- neeche coastal note box -->
+    <section class="coastal-note-banner">
+      <div>
+        <h4><i class="fa-solid fa-compass"></i> Looking for Specific Beach or Season Answers?</h4>
+        <p>Check our FAQs or submit a detailed travel question on the Queries page.</p>
+      </div>
+      <a href="queries.html" class="banner-link">Go to Queries &amp; FAQs</a>
+    </section>
+
+  </main>
+
+  <!-- footer -->
+  <footer>
+    <div class="footer-grid">
+      <!-- col 1: brand info -->
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-umbrella-beach"></i> Beauty Of Beaches</h3>
+        <p>Exploring famous beaches across North, South, East, and West zones with travel guides and route info.</p>
+        <p><i class="fa-solid fa-location-dot"></i> Karachi, Pakistan</p>
+        <p><i class="fa-solid fa-envelope"></i> info@beautyofbeaches.com</p>
+        <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+      </div>
+
+      <!-- col 2: quick links -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+          <li><a href="north.html"><i class="fa-solid fa-angle-right"></i> North Zone</a></li>
+          <li><a href="south.html"><i class="fa-solid fa-angle-right"></i> South Zone</a></li>
+          <li><a href="east.html"><i class="fa-solid fa-angle-right"></i> East Zone</a></li>
+          <li><a href="west.html"><i class="fa-solid fa-angle-right"></i> West Zone</a></li>
+          <li><a href="gallery.html"><i class="fa-solid fa-angle-right"></i> Gallery</a></li>
+          <li><a href="about.html"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+          <li><a href="queries.html"><i class="fa-solid fa-angle-right"></i> Queries</a></li>
+          <li><a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
+          <li><a href="index.html#sitemap"><i class="fa-solid fa-angle-right"></i> Site Map</a></li>
+        </ul>
+      </div>
+
+      <!-- col 3: social links -->
+      <div class="footer-col">
+        <h4>Connect With Us</h4>
+        <p>Follow us on social media for coastal updates and travel tips:</p>
+        <div class="social-icons">
+          <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="fb">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="ig">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://whatsapp.com" target="_blank" aria-label="WhatsApp" class="wa">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a href="https://youtube.com" target="_blank" aria-label="YouTube" class="yt">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Beauty Of Beaches. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- neeche chalne wali ticker bar -->
+  <div id="tickerBar">
+    <p class="ticker-content">
+      Welcome to Beauty Of Beaches &nbsp;|&nbsp; North, South, East &amp; West Coastal Guide &nbsp;|&nbsp; Date, Time &amp; Geolocation will display here via JavaScript
+    </p>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

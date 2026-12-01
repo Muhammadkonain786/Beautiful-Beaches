@@ -12,6 +12,7 @@ body {
 }
 
 /* Header */
+/* header (logo, heading aur visitorBox) ko upar fix rakhna */
 header {
   background-color: #0a5c8a;
   color: white;
@@ -19,6 +20,9 @@ header {
   align-items: center;
   justify-content: space-between;
   padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1030;
 }
 
 header img {
@@ -33,12 +37,12 @@ header img {
   font-weight: bold;
 }
 
-/* Menu (Fixed / Sticky at Top) */
+/* Menu (Fixed / Sticky below Header) */
 nav {
   background-color: #08435f;
   position: sticky;
-  top: 0;
-  z-index: 1000;
+  top: 80px; /* header ki ~80px height ke bilkul neeche */
+  z-index: 1020;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
 }
 
@@ -47,6 +51,7 @@ nav ul {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  margin: 0;
 }
 
 nav a {
@@ -71,7 +76,28 @@ nav a:focus {
 
 section[id],
 div[id] {
-  scroll-margin-top: 60px;
+  scroll-margin-top: 130px;
+}
+
+/* choti screen par nav wrap ho to header ki height barh sakti hai */
+@media (max-width: 700px) {
+  header img {
+    height: 46px;
+  }
+
+  header h1 {
+    font-size: 20px;
+    margin: 0;
+  }
+
+  nav {
+    top: 66px;
+  }
+
+  section[id],
+  div[id] {
+    scroll-margin-top: 150px;
+  }
 }
 
 /* Slider (Bootstrap carousel) */

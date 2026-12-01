@@ -1,0 +1,244 @@
+/* sitemap page main container */
+.sitemap-wrapper {
+  max-width: 1200px;
+  margin: 20px auto 50px auto;
+  padding: 0 20px;
+}
+
+.sitemap-intro {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 28px auto;
+  color: #234;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* top home root badge */
+.root-node-box {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.root-node {
+  display: inline-block;
+  background-color: #0a5c8a;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 13px 28px;
+  border-radius: 8px;
+  border-bottom: 4px solid #f2a900;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.root-node i {
+  color: #f2a900;
+  margin-right: 8px;
+}
+
+.root-node:hover {
+  background-color: #f2a900;
+  color: #000000;
+}
+
+.root-node:hover i {
+  color: #0a5c8a;
+}
+
+/* har category ka block */
+.sitemap-section {
+  margin-bottom: 38px;
+}
+
+.section-heading {
+  color: #0a5c8a;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 18px;
+  padding-bottom: 8px;
+  border-bottom: 3px solid #f2a900;
+  display: inline-block;
+}
+
+.section-heading i {
+  color: #f2a900;
+  margin-right: 8px;
+}
+
+/* main pages cards grid */
+.main-pages-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.page-link-card {
+  background-color: #ffffff;
+  border: 1px solid #d5e7f2;
+  border-radius: 10px;
+  padding: 18px 20px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.page-link-card:hover {
+  transform: translateY(-3px);
+  border-color: #0a5c8a;
+}
+
+.page-link-card i {
+  font-size: 24px;
+  color: #0a5c8a;
+  background-color: #e6f3fa;
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-link-card:hover i {
+  background-color: #f2a900;
+  color: #000000;
+}
+
+.page-link-card h4 {
+  margin: 0 0 4px 0;
+  font-size: 17px;
+  font-weight: bold;
+  color: #0a5c8a;
+}
+
+.page-link-card p {
+  margin: 0;
+  font-size: 13px;
+  color: #456;
+}
+
+/* 4 zones tree cards */
+.zones-tree-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.zone-tree-card {
+  background-color: #ffffff;
+  border: 1px solid #d5e7f2;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.zone-card-header {
+  background-color: #0a5c8a;
+  padding: 14px 16px;
+}
+
+.zone-card-header a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: bold;
+  display: block;
+}
+
+.zone-card-header a i {
+  color: #f2a900;
+  margin-right: 6px;
+}
+
+.zone-card-header a:hover {
+  color: #f2a900;
+}
+
+.beach-tree-list {
+  list-style: none;
+  margin: 0;
+  padding: 14px 16px;
+}
+
+.beach-tree-list li {
+  padding: 9px 0;
+  border-bottom: 1px dashed #d9eaf5;
+}
+
+.beach-tree-list li:last-child {
+  border-bottom: none;
+  padding-bottom: 2px;
+}
+
+.beach-tree-list a {
+  text-decoration: none;
+  color: #123;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.beach-tree-list a i {
+  color: #0a5c8a;
+  font-size: 12px;
+}
+
+.beach-tree-list a:hover {
+  color: #0a5c8a;
+  padding-left: 5px;
+}
+
+/* bottom gallery links bar */
+.gallery-links-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.gallery-links-bar a {
+  background-color: #ffffff;
+  border: 1px solid #bfd7e6;
+  color: #0a5c8a;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.gallery-links-bar a i {
+  color: #f2a900;
+  margin-right: 6px;
+}
+
+.gallery-links-bar a:hover {
+  background-color: #0a5c8a;
+  color: #ffffff;
+}
+
+/* tablet screen ke liye */
+@media (max-width: 992px) {
+  .main-pages-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .zones-tree-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* mobile screen ke liye */
+@media (max-width: 576px) {
+  .main-pages-grid,
+  .zones-tree-grid {
+    grid-template-columns: 1fr;
+  }
+}
