@@ -7,29 +7,40 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <style>
-    /* detail page layout */
+    /* detail page container */
     .detail-page {
-      max-width: 1100px;
-      margin: 25px auto 40px auto;
+      max-width: 1180px;
+      margin: 25px auto 45px auto;
       padding: 0 20px;
     }
 
-    .big-beach-pic {
+    /* side-by-side grid: left picture, right content */
+    .detail-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    /* side mein sticky rehne wali picture */
+    .side-beach-pic {
       width: 100%;
-      height: 550px;
+      height: 440px;
       object-fit: cover;
       border-radius: 10px;
-      margin-bottom: 25px;
       display: block;
+      position: sticky;
+      top: 145px;
     }
 
-    .detail-page h2 {
+    .detail-content h2 {
       color: #0a5c8a;
-      margin-bottom: 15px;
+      margin-bottom: 16px;
       font-size: 30px;
+      font-weight: bold;
     }
 
-    .detail-page p {
+    .detail-content p {
       font-size: 16px;
       line-height: 1.85;
       color: #123;
@@ -41,7 +52,7 @@
     .back-link {
       display: inline-block;
       margin-top: 10px;
-      margin-bottom: 20px;
+      margin-bottom: 15px;
       padding: 10px 18px;
       background-color: #0a5c8a;
       color: white;
@@ -55,10 +66,15 @@
       color: black;
     }
 
-    /* mobile screen ke liye */
-    @media (max-width: 800px) {
-      .big-beach-pic {
-        height: 300px;
+    /* tablet aur mobile screen ke liye */
+    @media (max-width: 900px) {
+      .detail-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .side-beach-pic {
+        position: static;
+        height: 320px;
       }
     }
   </style>
@@ -95,33 +111,37 @@
     </ul>
   </nav>
 
-  <!-- bari pic aur full description -->
+  <!-- side pic aur full description -->
   <main class="detail-page">
-    <img src="../images/southbeach3.jpg" alt="Boulders Beach" class="big-beach-pic">
+    <div class="detail-layout">
+      <img src="../images/southbeach3.jpg" alt="Boulders Beach" class="side-beach-pic">
 
-    <h2>Boulders Beach (Cape Town, South Africa)</h2>
+      <div class="detail-content">
+        <h2>Boulders Beach (Cape Town, South Africa)</h2>
 
-    <p>Boulders Beach is a distinctive coastal spot located near Simon's Town on the Cape Peninsula in South Africa, not far from Cape Town and Table Mountain National Park. Unlike long, windswept ocean beaches, it consists of sheltered sandy pockets nestled among massive, smooth granite boulders. These giant rocks create natural wind breaks and calm coves that give the coastline a memorable look and feel.</p>
+        <p>Boulders Beach is a distinctive coastal spot located near Simon's Town on the Cape Peninsula in South Africa, not far from Cape Town and Table Mountain National Park. Unlike long, windswept ocean beaches, it consists of sheltered sandy pockets nestled among massive, smooth granite boulders. These giant rocks create natural wind breaks and calm coves that give the coastline a memorable look and feel.</p>
 
-    <p>The beach is world-famous for being home to a well-known colony of African penguins, also historically called jackass penguins because of their braying vocalizations. Starting from a small breeding pair that settled in the area in the early 1980s, the colony grew into a major wildlife attraction. Watching penguins waddle across the sand, rest near shrubs, or swim through clear water makes Boulders Beach unique among beaches globally.</p>
+        <p>The beach is world-famous for being home to a well-known colony of African penguins, also historically called jackass penguins because of their braying vocalizations. Starting from a small breeding pair that settled in the area in the early 1980s, the colony grew into a major wildlife attraction. Watching penguins waddle across the sand, rest near shrubs, or swim through clear water makes Boulders Beach unique among beaches globally.</p>
 
-    <p>Wooden boardwalks wind through the coastal vegetation and along the rocky shore, allowing visitors to observe the penguins comfortably from above. These pathways protect sensitive nesting areas and keep people at a safe distance from wildlife. Visitors can easily spot adults, juveniles, and chicks while learning about coastal conservation along the peninsula.</p>
+        <p>Wooden boardwalks wind through the coastal vegetation and along the rocky shore, allowing visitors to observe the penguins comfortably from above. These pathways protect sensitive nesting areas and keep people at a safe distance from wildlife. Visitors can easily spot adults, juveniles, and chicks while learning about coastal conservation along the peninsula.</p>
 
-    <p>Because Boulders Beach lies within a protected national park area, entry points and designated viewing zones help manage visitor access. Certain sections of the shore are set aside specifically for penguin habitat and viewing, while nearby sandy spots allow supervised swimming. Checking park access rules and boardwalk paths upon arrival makes the visit smooth.</p>
+        <p>Because Boulders Beach lies within a protected national park area, entry points and designated viewing zones help manage visitor access. Certain sections of the shore are set aside specifically for penguin habitat and viewing, while nearby sandy spots allow supervised swimming. Checking park access rules and boardwalk paths upon arrival makes the visit smooth.</p>
 
-    <p>The water in the sheltered coves is generally calmer than on the exposed Atlantic side of the Cape Peninsula. On mild, sunny days, swimmers often enjoy wading or swimming in the clearer cove water framed by granite boulders. Because Cape coastal water can feel brisk even in warm weather, a quick dip is often refreshing rather than overly warm.</p>
+        <p>The water in the sheltered coves is generally calmer than on the exposed Atlantic side of the Cape Peninsula. On mild, sunny days, swimmers often enjoy wading or swimming in the clearer cove water framed by granite boulders. Because Cape coastal water can feel brisk even in warm weather, a quick dip is often refreshing rather than overly warm.</p>
 
-    <p>Respecting wildlife boundaries is essential at Boulders Beach because African penguins are wild animals that can bite if cornered or stressed. Visitors should never try to touch, feed, chase, or block penguins on paths or sand. Keeping a respectful distance ensures the birds stay calm and healthy in their natural coastal habitat.</p>
+        <p>Respecting wildlife boundaries is essential at Boulders Beach because African penguins are wild animals that can bite if cornered or stressed. Visitors should never try to touch, feed, chase, or block penguins on paths or sand. Keeping a respectful distance ensures the birds stay calm and healthy in their natural coastal habitat.</p>
 
-    <p>The surrounding Simon's Town area and False Bay coastline offer plenty more to explore before or after visiting the beach. Historic town streets, harbor views, scenic coastal drives, and nearby viewpoints along the Cape Peninsula add variety to a day trip. Many travelers combine Boulders Beach with a wider route toward Cape Point.</p>
+        <p>The surrounding Simon's Town area and False Bay coastline offer plenty more to explore before or after visiting the beach. Historic town streets, harbor views, scenic coastal drives, and nearby viewpoints along the Cape Peninsula add variety to a day trip. Many travelers combine Boulders Beach with a wider route toward Cape Point.</p>
 
-    <p>Weather along the Cape Peninsula can change briskly with ocean winds and shifting clouds. Warmer, sunnier days from late spring through summer often bring more beachgoers, while spring and autumn offer crisp air and scenic light. Packing a light windbreaker or layers alongside sun protection is practical for Cape coastal weather.</p>
+        <p>Weather along the Cape Peninsula can change briskly with ocean winds and shifting clouds. Warmer, sunnier days from late spring through summer often bring more beachgoers, while spring and autumn offer crisp air and scenic light. Packing a light windbreaker or layers alongside sun protection is practical for Cape coastal weather.</p>
 
-    <p>Simple preparation helps visitors enjoy the scenery and wildlife comfortably throughout the day. Bringing drinking water, sunscreen, sunglasses, comfortable walking shoes for boardwalks, and a camera with zoom capability is helpful. Disposing of waste properly protects marine animals and seabirds from harmful plastic debris.</p>
+        <p>Simple preparation helps visitors enjoy the scenery and wildlife comfortably throughout the day. Bringing drinking water, sunscreen, sunglasses, comfortable walking shoes for boardwalks, and a camera with zoom capability is helpful. Disposing of waste properly protects marine animals and seabirds from harmful plastic debris.</p>
 
-    <p>Combining giant granite boulders, sheltered coves, and a thriving penguin colony, Boulders Beach offers a coastal experience unlike almost anywhere else. It stands out as a rich, nature-focused highlight of the South Zone.</p>
+        <p>Combining giant granite boulders, sheltered coves, and a thriving penguin colony, Boulders Beach offers a coastal experience unlike almost anywhere else. It stands out as a rich, nature-focused highlight of the South Zone.</p>
 
-    <a href="../south.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to South Zone</a>
+        <a href="../south.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to South Zone</a>
+      </div>
+    </div>
   </main>
 
   <!-- footer -->

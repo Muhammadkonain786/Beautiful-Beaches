@@ -7,29 +7,40 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <style>
-    /* detail page styling */
+    /* detail page container */
     .detail-page {
-      max-width: 1100px;
-      margin: 25px auto 40px auto;
+      max-width: 1180px;
+      margin: 25px auto 45px auto;
       padding: 0 20px;
     }
 
-    .big-beach-pic {
+    /* side-by-side layout: left picture, right content */
+    .detail-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    /* side mein aane wali picture */
+    .side-beach-pic {
       width: 100%;
-      height: 550px;
+      height: 440px;
       object-fit: cover;
       border-radius: 10px;
-      margin-bottom: 25px;
       display: block;
+      position: sticky;
+      top: 145px;
     }
 
-    .detail-page h2 {
+    .detail-content h2 {
       color: #0a5c8a;
-      margin-bottom: 15px;
+      margin-bottom: 16px;
       font-size: 30px;
+      font-weight: bold;
     }
 
-    .detail-page p {
+    .detail-content p {
       font-size: 16px;
       line-height: 1.85;
       color: #123;
@@ -41,7 +52,7 @@
     .back-link {
       display: inline-block;
       margin-top: 10px;
-      margin-bottom: 20px;
+      margin-bottom: 15px;
       padding: 10px 18px;
       background-color: #0a5c8a;
       color: white;
@@ -55,10 +66,15 @@
       color: black;
     }
 
-    /* mobile screen ke liye */
-    @media (max-width: 800px) {
-      .big-beach-pic {
-        height: 300px;
+    /* tablet aur mobile screen ke liye */
+    @media (max-width: 900px) {
+      .detail-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .side-beach-pic {
+        position: static;
+        height: 320px;
       }
     }
   </style>
@@ -95,31 +111,35 @@
     </ul>
   </nav>
 
-  <!-- bari pic aur full detail -->
+  <!-- side pic aur full detail -->
   <main class="detail-page">
-    <img src="../images/eastbeach1.jpg" alt="Bondi Beach" class="big-beach-pic">
+    <div class="detail-layout">
+      <img src="../images/eastbeach1.jpg" alt="Bondi Beach" class="side-beach-pic">
 
-    <h2>Bondi Beach (Sydney, Australia)</h2>
+      <div class="detail-content">
+        <h2>Bondi Beach (Sydney, Australia)</h2>
 
-    <p>Bondi Beach is one of Australia's most famous and energetic coastal destinations, situated in the eastern suburbs of Sydney along the Tasman Sea. Spanning roughly one kilometer in a gentle crescent of soft golden sand, it sits only a short ride from central Sydney. Because of its easy access and lively atmosphere, it attracts swimmers, surfers, walkers, and travelers throughout the year.</p>
+        <p>Bondi Beach is one of Australia's most famous and energetic coastal destinations, situated in the eastern suburbs of Sydney along the Tasman Sea. Spanning roughly one kilometer in a gentle crescent of soft golden sand, it sits only a short ride from central Sydney. Because of its easy access and lively atmosphere, it attracts swimmers, surfers, walkers, and travelers throughout the year.</p>
 
-    <p>Surfing culture is a major part of Bondi's identity, drawing both beginners taking lessons and experienced riders looking for rolling waves. The bay has a long history of beach safety and surf lifesaving, with clearly marked swimming areas and patrol flags. Swimmers are encouraged to stay strictly between the red and yellow flags because rips and shifting swells can occur along open ocean beaches.</p>
+        <p>Surfing culture is a major part of Bondi's identity, drawing both beginners taking lessons and experienced riders looking for rolling waves. The bay has a long history of beach safety and surf lifesaving, with clearly marked swimming areas and patrol flags. Swimmers are encouraged to stay strictly between the red and yellow flags because rips and shifting swells can occur along open ocean beaches.</p>
 
-    <p>At the southern end of the beach sits the famous Bondi Icebergs ocean pool, a seawater lap pool built right beside the crashing surf. Waves regularly wash over the pool edge, creating a dramatic view where calm lap swimming meets open ocean energy. Nearby grassy parklands and beachfront paths give visitors plenty of space to rest or stretch.</p>
+        <p>At the southern end of the beach sits the famous Bondi Icebergs ocean pool, a seawater lap pool built right beside the crashing surf. Waves regularly wash over the pool edge, creating a dramatic view where calm lap swimming meets open ocean energy. Nearby grassy parklands and beachfront paths give visitors plenty of space to rest or stretch.</p>
 
-    <p>One of the best ways to experience the coastline around Bondi is the scenic cliff-top walk toward Bronte and Coogee. Winding along sandstone headlands and coastal reserves, the trail offers wide views of bays, rock ledges, and ocean cliffs. Many locals and visitors walk or jog along this path in the morning or late afternoon for fresh sea air and coastal scenery.</p>
+        <p>One of the best ways to experience the coastline around Bondi is the scenic cliff-top walk toward Bronte and Coogee. Winding along sandstone headlands and coastal reserves, the trail offers wide views of bays, rock ledges, and ocean cliffs. Many locals and visitors walk or jog along this path in the morning or late afternoon for fresh sea air and coastal scenery.</p>
 
-    <p>The streets just behind Bondi Beach are packed with cafes, bakeries, surf shops, and casual eateries. Brunch culture, fresh coffee, smoothie bowls, and laid-back coastal dining define the neighborhood rhythm. Whether coming straight off the sand or stopping by after a coastal walk, food and drink options are steps away.</p>
+        <p>The streets just behind Bondi Beach are packed with cafes, bakeries, surf shops, and casual eateries. Brunch culture, fresh coffee, smoothie bowls, and laid-back coastal dining define the neighborhood rhythm. Whether coming straight off the sand or stopping by after a coastal walk, food and drink options are steps away.</p>
 
-    <p>Throughout the year, Bondi also hosts community gatherings, fitness groups, and outdoor cultural events. Seasonal displays and local festivals bring extra color to the promenade and parklands. Even on an ordinary day, watching surfers, walkers, and beachgoers gives the shoreline a lively sense of motion.</p>
+        <p>Throughout the year, Bondi also hosts community gatherings, fitness groups, and outdoor cultural events. Seasonal displays and local festivals bring extra color to the promenade and parklands. Even on an ordinary day, watching surfers, walkers, and beachgoers gives the shoreline a lively sense of motion.</p>
 
-    <p>Weather in Sydney allows beach visits across much of the year, though conditions shift noticeably by season. Late spring through summer brings warmer temperatures, longer daylight hours, and busier beaches, while autumn and spring offer milder warmth and fewer crowds. Ocean temperatures are warmest in late summer and cooler during winter months.</p>
+        <p>Weather in Sydney allows beach visits across much of the year, though conditions shift noticeably by season. Late spring through summer brings warmer temperatures, longer daylight hours, and busier beaches, while autumn and spring offer milder warmth and fewer crowds. Ocean temperatures are warmest in late summer and cooler during winter months.</p>
 
-    <p>Practical preparation helps make a visit to Bondi smooth and comfortable in any season. High-SPF sunscreen, sunglasses, a sun hat, water, and a towel are essential under bright Australian sun. Checking surf conditions and following lifeguard guidance keeps time in the water safe.</p>
+        <p>Practical preparation helps make a visit to Bondi smooth and comfortable in any season. High-SPF sunscreen, sunglasses, a sun hat, water, and a towel are essential under bright Australian sun. Checking surf conditions and following lifeguard guidance keeps time in the water safe.</p>
 
-    <p>Combining golden sand, active surf culture, cliff-top coastal walks, and vibrant neighborhood cafes, Bondi Beach captures the spirit of eastern Sydney. It stands out as an energetic, iconic highlight of the East Zone.</p>
+        <p>Combining golden sand, active surf culture, cliff-top coastal walks, and vibrant neighborhood cafes, Bondi Beach captures the spirit of eastern Sydney. It stands out as an energetic, iconic highlight of the East Zone.</p>
 
-    <a href="../east.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to East Zone</a>
+        <a href="../east.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to East Zone</a>
+      </div>
+    </div>
   </main>
 
   <!-- footer -->

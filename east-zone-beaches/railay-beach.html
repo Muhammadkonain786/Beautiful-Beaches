@@ -7,29 +7,40 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <style>
-    /* detail page styling */
+    /* detail page container */
     .detail-page {
-      max-width: 1100px;
-      margin: 25px auto 40px auto;
+      max-width: 1180px;
+      margin: 25px auto 45px auto;
       padding: 0 20px;
     }
 
-    .big-beach-pic {
+    /* side-by-side grid: left picture, right content */
+    .detail-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    /* side mein sticky rehne wali picture */
+    .side-beach-pic {
       width: 100%;
-      height: 550px;
+      height: 440px;
       object-fit: cover;
       border-radius: 10px;
-      margin-bottom: 25px;
       display: block;
+      position: sticky;
+      top: 145px;
     }
 
-    .detail-page h2 {
+    .detail-content h2 {
       color: #0a5c8a;
-      margin-bottom: 15px;
+      margin-bottom: 16px;
       font-size: 30px;
+      font-weight: bold;
     }
 
-    .detail-page p {
+    .detail-content p {
       font-size: 16px;
       line-height: 1.85;
       color: #123;
@@ -41,7 +52,7 @@
     .back-link {
       display: inline-block;
       margin-top: 10px;
-      margin-bottom: 20px;
+      margin-bottom: 15px;
       padding: 10px 18px;
       background-color: #0a5c8a;
       color: white;
@@ -55,10 +66,15 @@
       color: black;
     }
 
-    /* choti screen ke liye image height */
-    @media (max-width: 800px) {
-      .big-beach-pic {
-        height: 300px;
+    /* tablet aur mobile screen ke liye */
+    @media (max-width: 900px) {
+      .detail-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .side-beach-pic {
+        position: static;
+        height: 320px;
       }
     }
   </style>
@@ -95,33 +111,37 @@
     </ul>
   </nav>
 
-  <!-- bari pic aur full detail -->
+  <!-- side pic aur full detail -->
   <main class="detail-page">
-    <img src="../images/eastbeach2.jpg" alt="Railay Beach" class="big-beach-pic">
+    <div class="detail-layout">
+      <img src="../images/eastbeach2.jpg" alt="Railay Beach" class="side-beach-pic">
 
-    <h2>Railay Beach (Krabi, Thailand)</h2>
+      <div class="detail-content">
+        <h2>Railay Beach (Krabi, Thailand)</h2>
 
-    <p>Railay Beach is a scenic coastal area located on a small peninsula in Krabi province in southern Thailand, facing the clear waters of the Andaman Sea. Although it sits on the mainland, towering limestone cliffs cut it off from regular road access on land. As a result, almost all visitors arrive by traditional wooden longtail boat from nearby piers such as Ao Nang or Krabi Town.</p>
+        <p>Railay Beach is a scenic coastal area located on a small peninsula in Krabi province in southern Thailand, facing the clear waters of the Andaman Sea. Although it sits on the mainland, towering limestone cliffs cut it off from regular road access on land. As a result, almost all visitors arrive by traditional wooden longtail boat from nearby piers such as Ao Nang or Krabi Town.</p>
 
-    <p>The landscape around Railay is defined by dramatic karst cliffs, dense tropical greenery, and sheltered bays. Steep rock walls rise sharply behind the sand, giving the peninsula an enclosed, adventurous feel unlike wide open beaches. Traditional longtail boats lined up along the shallow turquoise water add classic southern Thai character to the shore.</p>
+        <p>The landscape around Railay is defined by dramatic karst cliffs, dense tropical greenery, and sheltered bays. Steep rock walls rise sharply behind the sand, giving the peninsula an enclosed, adventurous feel unlike wide open beaches. Traditional longtail boats lined up along the shallow turquoise water add classic southern Thai character to the shore.</p>
 
-    <p>Railay actually encompasses a few distinct coastal spots within a short walk of one another, including Railay West, Railay East, and Phra Nang Cave Beach. Railay West offers a broad sandy stretch ideal for watching sunsets over the water, while Phra Nang features dramatic rock formations and caves near the cliff edge. Walking between sides along shaded footpaths takes only a few minutes.</p>
+        <p>Railay actually encompasses a few distinct coastal spots within a short walk of one another, including Railay West, Railay East, and Phra Nang Cave Beach. Railay West offers a broad sandy stretch ideal for watching sunsets over the water, while Phra Nang features dramatic rock formations and caves near the cliff edge. Walking between sides along shaded footpaths takes only a few minutes.</p>
 
-    <p>Outdoor activities around Railay appeal strongly to active travelers and nature lovers. Kayaking along the cliffs, boat trips to nearby islands, and rock climbing on limestone routes are all popular pastimes. On calm days, visitors also enjoy wading in clear water and taking in views of neighboring rock islands offshore.</p>
+        <p>Outdoor activities around Railay appeal strongly to active travelers and nature lovers. Kayaking along the cliffs, boat trips to nearby islands, and rock climbing on limestone routes are all popular pastimes. On calm days, visitors also enjoy wading in clear water and taking in views of neighboring rock islands offshore.</p>
 
-    <p>Because there are no cars or city highways inside Railay, getting around happens on foot or by boat. Footpaths connect beach areas, small resorts, restaurants, and shops tucked beneath the trees and cliffs. This car-free layout makes the atmosphere noticeably more relaxed than busy resort towns.</p>
+        <p>Because there are no cars or city highways inside Railay, getting around happens on foot or by boat. Footpaths connect beach areas, small resorts, restaurants, and shops tucked beneath the trees and cliffs. This car-free layout makes the atmosphere noticeably more relaxed than busy resort towns.</p>
 
-    <p>Tides in the Andaman Sea can noticeably change how wide the shoreline looks at different hours of the day. At low tide, broader expanses of sand and tidal flats appear, while at high tide water comes closer to boats and beach edges. Boat boarding spots and swimming depth can also shift with the tide.</p>
+        <p>Tides in the Andaman Sea can noticeably change how wide the shoreline looks at different hours of the day. At low tide, broader expanses of sand and tidal flats appear, while at high tide water comes closer to boats and beach edges. Boat boarding spots and swimming depth can also shift with the tide.</p>
 
-    <p>Seasonal weather in Krabi plays a major role in planning a trip to Railay Beach. The drier, calmer months from late autumn through spring generally bring sunnier skies and smoother boat rides across the bay. During the wetter monsoon season, heavier rain showers and choppier sea conditions can occur more frequently.</p>
+        <p>Seasonal weather in Krabi plays a major role in planning a trip to Railay Beach. The drier, calmer months from late autumn through spring generally bring sunnier skies and smoother boat rides across the bay. During the wetter monsoon season, heavier rain showers and choppier sea conditions can occur more frequently.</p>
 
-    <p>Respecting wildlife and natural surroundings helps keep the peninsula clean and safe for everyone. Macaque monkeys sometimes live near cliffs and footpaths and may approach bags or food if left unattended. Keeping belongings secure and carrying out trash protects both visitors and coastal wildlife.</p>
+        <p>Respecting wildlife and natural surroundings helps keep the peninsula clean and safe for everyone. Macaque monkeys sometimes live near cliffs and footpaths and may approach bags or food if left unattended. Keeping belongings secure and carrying out trash protects both visitors and coastal wildlife.</p>
 
-    <p>Simple travel preparation makes arriving by boat and spending the day on Railay much easier. Packing light clothing, reef-safe sunscreen, sunglasses, insect repellent, drinking water, and a dry bag for boat rides is practical. Slip-on sandals or water shoes also come in handy when stepping into shallow water from a boat.</p>
+        <p>Simple travel preparation makes arriving by boat and spending the day on Railay much easier. Packing light clothing, reef-safe sunscreen, sunglasses, insect repellent, drinking water, and a dry bag for boat rides is practical. Slip-on sandals or water shoes also come in handy when stepping into shallow water from a boat.</p>
 
-    <p>With its towering limestone cliffs, boat-only arrival, turquoise Andaman water, and sunset views, Railay Beach offers a memorable tropical escape. It stands out as a dramatic, nature-rich highlight of the East Zone.</p>
+        <p>With its towering limestone cliffs, boat-only arrival, turquoise Andaman water, and sunset views, Railay Beach offers a memorable tropical escape. It stands out as a dramatic, nature-rich highlight of the East Zone.</p>
 
-    <a href="../east.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to East Zone</a>
+        <a href="../east.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to East Zone</a>
+      </div>
+    </div>
   </main>
 
   <!-- footer -->

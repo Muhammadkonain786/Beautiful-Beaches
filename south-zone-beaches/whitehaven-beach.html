@@ -7,29 +7,40 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <style>
-    /* detail page styling */
+    /* detail page container */
     .detail-page {
-      max-width: 1100px;
-      margin: 25px auto 40px auto;
+      max-width: 1180px;
+      margin: 25px auto 45px auto;
       padding: 0 20px;
     }
 
-    .big-beach-pic {
+    /* side-by-side grid: left picture, right content */
+    .detail-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    /* side mein sticky rehne wali picture */
+    .side-beach-pic {
       width: 100%;
-      height: 550px;
+      height: 440px;
       object-fit: cover;
       border-radius: 10px;
-      margin-bottom: 25px;
       display: block;
+      position: sticky;
+      top: 145px;
     }
 
-    .detail-page h2 {
+    .detail-content h2 {
       color: #0a5c8a;
-      margin-bottom: 15px;
+      margin-bottom: 16px;
       font-size: 30px;
+      font-weight: bold;
     }
 
-    .detail-page p {
+    .detail-content p {
       font-size: 16px;
       line-height: 1.85;
       color: #123;
@@ -41,7 +52,7 @@
     .back-link {
       display: inline-block;
       margin-top: 10px;
-      margin-bottom: 20px;
+      margin-bottom: 15px;
       padding: 10px 18px;
       background-color: #0a5c8a;
       color: white;
@@ -55,10 +66,15 @@
       color: black;
     }
 
-    /* choti screen ke liye */
-    @media (max-width: 800px) {
-      .big-beach-pic {
-        height: 300px;
+    /* tablet aur mobile screen ke liye */
+    @media (max-width: 900px) {
+      .detail-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .side-beach-pic {
+        position: static;
+        height: 320px;
       }
     }
   </style>
@@ -95,33 +111,37 @@
     </ul>
   </nav>
 
-  <!-- bari pic aur full detail -->
+  <!-- side pic aur full detail -->
   <main class="detail-page">
-    <img src="../images/southbeach2.jpg" alt="Whitehaven Beach" class="big-beach-pic">
+    <div class="detail-layout">
+      <img src="../images/southbeach2.jpg" alt="Whitehaven Beach" class="side-beach-pic">
 
-    <h2>Whitehaven Beach (Whitsunday Islands, Australia)</h2>
+      <div class="detail-content">
+        <h2>Whitehaven Beach (Whitsunday Islands, Australia)</h2>
 
-    <p>Whitehaven Beach is a world-renowned stretch of coastline located on Whitsunday Island, the largest island in the Whitsunday Islands off the coast of Queensland, Australia. Extending for roughly seven kilometers along the island's shore, it is celebrated for its remarkably bright white sand and clear blue-green waters. Because it sits within protected island surroundings, the beach feels natural, uncrowded by buildings, and deeply scenic.</p>
+        <p>Whitehaven Beach is a world-renowned stretch of coastline located on Whitsunday Island, the largest island in the Whitsunday Islands off the coast of Queensland, Australia. Extending for roughly seven kilometers along the island's shore, it is celebrated for its remarkably bright white sand and clear blue-green waters. Because it sits within protected island surroundings, the beach feels natural, uncrowded by buildings, and deeply scenic.</p>
 
-    <p>What sets Whitehaven Beach apart from many other beaches is the composition and brightness of its sand. The sand consists largely of fine, pure white silica that reflects sunlight rather than absorbing as much heat as darker sands. As a result, it often feels cooler underfoot and stays soft and fine along the shoreline.</p>
+        <p>What sets Whitehaven Beach apart from many other beaches is the composition and brightness of its sand. The sand consists largely of fine, pure white silica that reflects sunlight rather than absorbing as much heat as darker sands. As a result, it often feels cooler underfoot and stays soft and fine along the shoreline.</p>
 
-    <p>At the northern end of the beach lies Hill Inlet, a stunning tidal area where shifting sands and turquoise channels blend together. As the tide rises and falls, water moves through sandbars and channels to create swirling patterns of pale blue and bright white. Walking up to the Hill Inlet lookout offers a panoramic view of this natural interplay between sand and water.</p>
+        <p>At the northern end of the beach lies Hill Inlet, a stunning tidal area where shifting sands and turquoise channels blend together. As the tide rises and falls, water moves through sandbars and channels to create swirling patterns of pale blue and bright white. Walking up to the Hill Inlet lookout offers a panoramic view of this natural interplay between sand and water.</p>
 
-    <p>Because Whitehaven Beach is on an island, visitors reach it by boat tour, catamaran, sailing vessel, or scenic flight from nearby hubs like Airlie Beach or Hamilton Island. Arriving by boat across the Whitsunday waters gives travelers views of surrounding green islands and calm bays before stepping onto the white shore. Excursion trips typically include scheduled time to walk the beach, swim, and visit viewpoints.</p>
+        <p>Because Whitehaven Beach is on an island, visitors reach it by boat tour, catamaran, sailing vessel, or scenic flight from nearby hubs like Airlie Beach or Hamilton Island. Arriving by boat across the Whitsunday waters gives travelers views of surrounding green islands and calm bays before stepping onto the white shore. Excursion trips typically include scheduled time to walk the beach, swim, and visit viewpoints.</p>
 
-    <p>The water along Whitehaven Beach is known for its clear visibility and gentle, inviting appearance on calm days. Visitors enjoy wading along the shallow edge, taking leisurely swims, and capturing photos of the bright contrast between white sand and sea. Because marine conditions and tides vary across the day, following tour guides and safety advice is important.</p>
+        <p>The water along Whitehaven Beach is known for its clear visibility and gentle, inviting appearance on calm days. Visitors enjoy wading along the shallow edge, taking leisurely swims, and capturing photos of the bright contrast between white sand and sea. Because marine conditions and tides vary across the day, following tour guides and safety advice is important.</p>
 
-    <p>Protecting this delicate coastal environment is a top priority in the Whitsunday region. Fine silica sand can be abrasive to camera lenses, phones, and watches, and it can also easily stick to damp skin and clothing. Using a protective pouch for electronics and brushing sand off before boarding boats helps keep both gear and the beach in great shape.</p>
+        <p>Protecting this delicate coastal environment is a top priority in the Whitsunday region. Fine silica sand can be abrasive to camera lenses, phones, and watches, and it can also easily stick to damp skin and clothing. Using a protective pouch for electronics and brushing sand off before boarding boats helps keep both gear and the beach in great shape.</p>
 
-    <p>Marine awareness is another important part of visiting tropical Australian waters. Depending on the season, visitors may be advised about marine stingers or rays in shallow areas, and tours often provide guidance on safe swimming spots. Respecting wildlife and keeping the shoreline completely free of litter preserves the pristine character of the island.</p>
+        <p>Marine awareness is another important part of visiting tropical Australian waters. Depending on the season, visitors may be advised about marine stingers or rays in shallow areas, and tours often provide guidance on safe swimming spots. Respecting wildlife and keeping the shoreline completely free of litter preserves the pristine character of the island.</p>
 
-    <p>Weather in the Whitsundays is warm and tropical for much of the year, with drier, sunnier months often favored for boating and clear skies. Even during warmer or more humid periods, coastal breezes along the water can make time outdoors pleasant. Checking local forecasts helps travelers plan around wind and sea conditions.</p>
+        <p>Weather in the Whitsundays is warm and tropical for much of the year, with drier, sunnier months often favored for boating and clear skies. Even during warmer or more humid periods, coastal breezes along the water can make time outdoors pleasant. Checking local forecasts helps travelers plan around wind and sea conditions.</p>
 
-    <p>Since Whitehaven Beach has no permanent shops or large resorts directly on the sand, preparation is key for a comfortable day trip. Travelers usually bring sun protection such as a wide-brimmed hat, sunglasses, reef-safe sunscreen, water, and a light cover-up. Many boat tours also provide shade umbrellas or refreshments during the stop.</p>
+        <p>Since Whitehaven Beach has no permanent shops or large resorts directly on the sand, preparation is key for a comfortable day trip. Travelers usually bring sun protection such as a wide-brimmed hat, sunglasses, reef-safe sunscreen, water, and a light cover-up. Many boat tours also provide shade umbrellas or refreshments during the stop.</p>
 
-    <p>With its bright silica sand, shifting tidal channels at Hill Inlet, and peaceful island setting, Whitehaven Beach remains one of the most memorable beaches in the Southern Hemisphere. It offers a pure, natural coastal experience that highlights the beauty of the South Zone.</p>
+        <p>With its bright silica sand, shifting tidal channels at Hill Inlet, and peaceful island setting, Whitehaven Beach remains one of the most memorable beaches in the Southern Hemisphere. It offers a pure, natural coastal experience that highlights the beauty of the South Zone.</p>
 
-    <a href="../south.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to South Zone</a>
+        <a href="../south.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to South Zone</a>
+      </div>
+    </div>
   </main>
 
   <!-- footer -->

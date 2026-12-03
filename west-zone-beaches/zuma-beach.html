@@ -7,29 +7,40 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <style>
-    /* detail page styling */
+    /* detail page container */
     .detail-page {
-      max-width: 1100px;
-      margin: 25px auto 40px auto;
+      max-width: 1180px;
+      margin: 25px auto 45px auto;
       padding: 0 20px;
     }
 
-    .big-beach-pic {
+    /* side-by-side grid: left picture, right content */
+    .detail-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    /* side mein sticky rehne wali picture */
+    .side-beach-pic {
       width: 100%;
-      height: 550px;
+      height: 440px;
       object-fit: cover;
       border-radius: 10px;
-      margin-bottom: 25px;
       display: block;
+      position: sticky;
+      top: 145px;
     }
 
-    .detail-page h2 {
+    .detail-content h2 {
       color: #0a5c8a;
-      margin-bottom: 15px;
+      margin-bottom: 16px;
       font-size: 30px;
+      font-weight: bold;
     }
 
-    .detail-page p {
+    .detail-content p {
       font-size: 16px;
       line-height: 1.85;
       color: #123;
@@ -41,7 +52,7 @@
     .back-link {
       display: inline-block;
       margin-top: 10px;
-      margin-bottom: 20px;
+      margin-bottom: 15px;
       padding: 10px 18px;
       background-color: #0a5c8a;
       color: white;
@@ -55,10 +66,15 @@
       color: black;
     }
 
-    /* mobile screen ke liye */
-    @media (max-width: 800px) {
-      .big-beach-pic {
-        height: 300px;
+    /* tablet aur mobile screen ke liye */
+    @media (max-width: 900px) {
+      .detail-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .side-beach-pic {
+        position: static;
+        height: 320px;
       }
     }
   </style>
@@ -95,29 +111,33 @@
     </ul>
   </nav>
 
-  <!-- bari pic aur full detail -->
+  <!-- side pic aur full detail -->
   <main class="detail-page">
-    <img src="../images/westbeach3.jpg" alt="Zuma Beach" class="big-beach-pic">
+    <div class="detail-layout">
+      <img src="../images/westbeach3.jpg" alt="Zuma Beach" class="side-beach-pic">
 
-    <h2>Zuma Beach (Malibu, California, USA)</h2>
+      <div class="detail-content">
+        <h2>Zuma Beach (Malibu, California, USA)</h2>
 
-    <p>Zuma Beach is one of the largest and most popular beaches in Malibu, California, stretching along the Pacific coastline near the Santa Monica Mountains. Known for its wide expanses of soft sand and open ocean views, it feels spacious and breezy compared to smaller, crowded coves. It is a favorite destination for beachgoers looking for open shoreline and coastal scenery.</p>
+        <p>Zuma Beach is one of the largest and most popular beaches in Malibu, California, stretching along the Pacific coastline near the Santa Monica Mountains. Known for its wide expanses of soft sand and open ocean views, it feels spacious and breezy compared to smaller, crowded coves. It is a favorite destination for beachgoers looking for open shoreline and coastal scenery.</p>
 
-    <p>The sheer width and length of Zuma Beach give visitors plenty of room to walk, relax on the sand, or enjoy outdoor games. Because the shoreline is long and open, you can easily find a spot away from immediate crowds even on busy days. Views looking along the coast toward coastal hills and open Pacific water make walks along the tide line especially scenic.</p>
+        <p>The sheer width and length of Zuma Beach give visitors plenty of room to walk, relax on the sand, or enjoy outdoor games. Because the shoreline is long and open, you can easily find a spot away from immediate crowds even on busy days. Views looking along the coast toward coastal hills and open Pacific water make walks along the tide line especially scenic.</p>
 
-    <p>Surfing, bodyboarding, and wading are common activities along Zuma's shoreline when ocean conditions allow. Because it faces the open Pacific Ocean, waves and surf can sometimes be stronger or more active than in sheltered bays. Checking water conditions and staying mindful of currents helps keep time in the water safe.</p>
+        <p>Surfing, bodyboarding, and wading are common activities along Zuma's shoreline when ocean conditions allow. Because it faces the open Pacific Ocean, waves and surf can sometimes be stronger or more active than in sheltered bays. Checking water conditions and staying mindful of currents helps keep time in the water safe.</p>
 
-    <p>Unlike densely built urban beaches lined with high-rise buildings right along the sand, Zuma feels more open and natural. Parking lots, restrooms, and basic beach facilities sit near the landward side, keeping the focus on sand, ocean, and coastal views. Many visitors spend hours simply enjoying the fresh air, sound of surf, and sunlight.</p>
+        <p>Unlike densely built urban beaches lined with high-rise buildings right along the sand, Zuma feels more open and natural. Parking lots, restrooms, and basic beach facilities sit near the landward side, keeping the focus on sand, ocean, and coastal views. Many visitors spend hours simply enjoying the fresh air, sound of surf, and sunlight.</p>
 
-    <p>Driving to Zuma Beach along Pacific Coast Highway is part of the coastal experience in Malibu. The route offers sweeping views of the ocean on one side and rolling hills and coastal landscapes on the other. Arriving earlier in the day often makes parking easier during warmer months and weekends.</p>
+        <p>Driving to Zuma Beach along Pacific Coast Highway is part of the coastal experience in Malibu. The route offers sweeping views of the ocean on one side and rolling hills and coastal landscapes on the other. Arriving earlier in the day often makes parking easier during warmer months and weekends.</p>
 
-    <p>Seasonal weather in Malibu brings warm, sunny days during late spring, summer, and early fall, while cooler coastal breezes can blow off the Pacific. Even when air temperatures feel warm, the Pacific water stays cool throughout the year. Bringing a light jacket or sweater for late afternoon breezes is often helpful.</p>
+        <p>Seasonal weather in Malibu brings warm, sunny days during late spring, summer, and early fall, while cooler coastal breezes can blow off the Pacific. Even when air temperatures feel warm, the Pacific water stays cool throughout the year. Bringing a light jacket or sweater for late afternoon breezes is often helpful.</p>
 
-    <p>Simple preparation makes a day at Zuma Beach comfortable and smooth. Carrying sunscreen, sunglasses, a sun hat, plenty of water, and beach towels or chairs is recommended on wide open sand. Keeping the beach clean by disposing of trash properly helps protect coastal wildlife and marine habitats.</p>
+        <p>Simple preparation makes a day at Zuma Beach comfortable and smooth. Carrying sunscreen, sunglasses, a sun hat, plenty of water, and beach towels or chairs is recommended on wide open sand. Keeping the beach clean by disposing of trash properly helps protect coastal wildlife and marine habitats.</p>
 
-    <p>With its wide sandy stretches, open Pacific views, coastal drive access, and relaxed Malibu setting, Zuma Beach offers a refreshing seaside outing. It stands out as an open, scenic highlight of the West Zone.</p>
+        <p>With its wide sandy stretches, open Pacific views, coastal drive access, and relaxed Malibu setting, Zuma Beach offers a refreshing seaside outing. It stands out as an open, scenic highlight of the West Zone.</p>
 
-    <a href="../west.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to West Zone</a>
+        <a href="../west.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to West Zone</a>
+      </div>
+    </div>
   </main>
 
   <!-- footer -->

@@ -7,29 +7,40 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <style>
-    /* detail page styling */
+    /* detail page container */
     .detail-page {
-      max-width: 1100px;
-      margin: 25px auto 40px auto;
+      max-width: 1180px;
+      margin: 25px auto 45px auto;
       padding: 0 20px;
     }
 
-    .big-beach-pic {
+    /* side-by-side grid: left picture, right content */
+    .detail-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    /* side mein sticky rehne wali picture */
+    .side-beach-pic {
       width: 100%;
-      height: 550px;
+      height: 440px;
       object-fit: cover;
       border-radius: 10px;
-      margin-bottom: 25px;
       display: block;
+      position: sticky;
+      top: 145px;
     }
 
-    .detail-page h2 {
+    .detail-content h2 {
       color: #0a5c8a;
-      margin-bottom: 15px;
+      margin-bottom: 16px;
       font-size: 30px;
+      font-weight: bold;
     }
 
-    .detail-page p {
+    .detail-content p {
       font-size: 16px;
       line-height: 1.85;
       color: #123;
@@ -41,7 +52,7 @@
     .back-link {
       display: inline-block;
       margin-top: 10px;
-      margin-bottom: 20px;
+      margin-bottom: 15px;
       padding: 10px 18px;
       background-color: #0a5c8a;
       color: white;
@@ -55,10 +66,15 @@
       color: black;
     }
 
-    /* mobile screen ke liye */
-    @media (max-width: 800px) {
-      .big-beach-pic {
-        height: 300px;
+    /* tablet aur mobile screen ke liye */
+    @media (max-width: 900px) {
+      .detail-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .side-beach-pic {
+        position: static;
+        height: 320px;
       }
     }
   </style>
@@ -95,37 +111,41 @@
     </ul>
   </nav>
 
-  <!-- bari pic aur full detail -->
+  <!-- side pic aur full detail -->
   <main class="detail-page">
-    <img src="../images/northbeach2.jpg" alt="Praia da Marinha" class="big-beach-pic">
+    <div class="detail-layout">
+      <img src="../images/northbeach2.jpg" alt="Praia da Marinha" class="side-beach-pic">
 
-    <h2>Praia da Marinha (Algarve, Portugal)</h2>
+      <div class="detail-content">
+        <h2>Praia da Marinha (Algarve, Portugal)</h2>
 
-    <p>Praia da Marinha is one of the most celebrated beaches in southern Portugal, situated along the Atlantic coastline of the Algarve region near Caramujeira and Lagoa. Over the years, travel guides and international rankings have frequently named it among the finest beaches in Europe and the world. Its reputation comes from a rare combination of golden-orange limestone cliffs, clear ocean water, and dramatic rock formations rising straight out of the sea.</p>
+        <p>Praia da Marinha is one of the most celebrated beaches in southern Portugal, situated along the Atlantic coastline of the Algarve region near Caramujeira and Lagoa. Over the years, travel guides and international rankings have frequently named it among the finest beaches in Europe and the world. Its reputation comes from a rare combination of golden-orange limestone cliffs, clear ocean water, and dramatic rock formations rising straight out of the sea.</p>
 
-    <p>The cliffs surrounding Praia da Marinha are rich in warm tones of gold, amber, and ochre that glow brightly when hit by sunlight. Over thousands of years, wind, rain, and ocean waves have carved arches, ledges, and sea stacks into the soft limestone rock. One of the most famous sights here is the twin-arch rock formation near the shore, which appears in countless photographs of the Algarve coast.</p>
+        <p>The cliffs surrounding Praia da Marinha are rich in warm tones of gold, amber, and ochre that glow brightly when hit by sunlight. Over thousands of years, wind, rain, and ocean waves have carved arches, ledges, and sea stacks into the soft limestone rock. One of the most famous sights here is the twin-arch rock formation near the shore, which appears in countless photographs of the Algarve coast.</p>
 
-    <p>Unlike wide, open city beaches that stretch for kilometers without interruption, Praia da Marinha feels compact and scenic. The sandy shoreline sits tucked beneath steep cliff walls, creating a cozy coastal pocket where visitors can relax near the water. Depending on the tide, the beach area can look slightly narrower at high tide and more spacious when the tide goes out.</p>
+        <p>Unlike wide, open city beaches that stretch for kilometers without interruption, Praia da Marinha feels compact and scenic. The sandy shoreline sits tucked beneath steep cliff walls, creating a cozy coastal pocket where visitors can relax near the water. Depending on the tide, the beach area can look slightly narrower at high tide and more spacious when the tide goes out.</p>
 
-    <p>Getting down to the sand from the top parking and viewing area involves walking along pathways and descending wooden or stone steps cut into the cliffside. The walk down is part of the scenery, offering changing views of the cove and the ocean as you get closer to the shoreline. Because there is a climb back up at the end of the visit, taking it slow and wearing comfortable footwear is always a smart idea.</p>
+        <p>Getting down to the sand from the top parking and viewing area involves walking along pathways and descending wooden or stone steps cut into the cliffside. The walk down is part of the scenery, offering changing views of the cove and the ocean as you get closer to the shoreline. Because there is a climb back up at the end of the visit, taking it slow and wearing comfortable footwear is always a smart idea.</p>
 
-    <p>The water at Praia da Marinha is generally clear and inviting, making it a favorite spot for swimming and snorkeling during calm weather. Near the rocks and submerged ledges, swimmers and snorkelers can spot small coastal fish and underwater rock textures. Since ocean currents and swell conditions can shift, checking water conditions and staying mindful of depth changes is important.</p>
+        <p>The water at Praia da Marinha is generally clear and inviting, making it a favorite spot for swimming and snorkeling during calm weather. Near the rocks and submerged ledges, swimmers and snorkelers can spot small coastal fish and underwater rock textures. Since ocean currents and swell conditions can shift, checking water conditions and staying mindful of depth changes is important.</p>
 
-    <p>Boat and kayak tours are another popular way to explore the coastline around Praia da Marinha. Small vessels can glide past towering cliffs, look into sea arches, and visit nearby coves and grottoes that are harder to reach from land. Guided boat trips also share helpful local details about the rock formations and coastal wildlife along the route.</p>
+        <p>Boat and kayak tours are another popular way to explore the coastline around Praia da Marinha. Small vessels can glide past towering cliffs, look into sea arches, and visit nearby coves and grottoes that are harder to reach from land. Guided boat trips also share helpful local details about the rock formations and coastal wildlife along the route.</p>
 
-    <p>For visitors who enjoy walking rather than spending the whole day on the sand, the cliff-top trail above the beach is a major highlight. Walking along the upper path gives sweeping panoramas of the Atlantic Ocean, coastal scrub, and jagged rock outcrops stretching along the Algarve. Many travelers walk along the cliff tops to enjoy fresh sea air and wide views even when the beach below is busy.</p>
+        <p>For visitors who enjoy walking rather than spending the whole day on the sand, the cliff-top trail above the beach is a major highlight. Walking along the upper path gives sweeping panoramas of the Atlantic Ocean, coastal scrub, and jagged rock outcrops stretching along the Algarve. Many travelers walk along the cliff tops to enjoy fresh sea air and wide views even when the beach below is busy.</p>
 
-    <p>Seasonal weather in the Algarve makes the timing of a trip an important part of planning. The period from late spring to early autumn, especially June through September, brings warm sunny days, longer daylight hours, and popular beach weather. Spring and early autumn can offer slightly milder temperatures and fewer crowds while still providing pleasant coastal days.</p>
+        <p>Seasonal weather in the Algarve makes the timing of a trip an important part of planning. The period from late spring to early autumn, especially June through September, brings warm sunny days, longer daylight hours, and popular beach weather. Spring and early autumn can offer slightly milder temperatures and fewer crowds while still providing pleasant coastal days.</p>
 
-    <p>Crowd levels at Praia da Marinha can vary noticeably throughout the day and across seasons. During peak summer months, parking spaces near the top fill up early, and the cove can become lively by late morning. Arriving earlier in the day or later in the afternoon often makes finding parking easier and gives a more relaxed experience.</p>
+        <p>Crowd levels at Praia da Marinha can vary noticeably throughout the day and across seasons. During peak summer months, parking spaces near the top fill up early, and the cove can become lively by late morning. Arriving earlier in the day or later in the afternoon often makes finding parking easier and gives a more relaxed experience.</p>
 
-    <p>Safety around coastal cliffs is something every visitor should keep in mind at Praia da Marinha. Limestone cliffs along the Algarve can experience rockfalls or erosion, so staying on marked paths and away from overhanging edges or cliff bases is essential. Paying attention to warning signs and local guidance helps keep everyone safe while enjoying the scenery.</p>
+        <p>Safety around coastal cliffs is something every visitor should keep in mind at Praia da Marinha. Limestone cliffs along the Algarve can experience rockfalls or erosion, so staying on marked paths and away from overhanging edges or cliff bases is essential. Paying attention to warning signs and local guidance helps keep everyone safe while enjoying the scenery.</p>
 
-    <p>Practical preparation also helps make a day at the beach smooth and comfortable. Bringing sun hat, sunscreen, sunglasses, drinking water, and a light layer for coastal breezes is recommended since sun exposure on open sand and cliff paths can be strong. Visitors should also carry out any litter so the beach remains clean and natural.</p>
+        <p>Practical preparation also helps make a day at the beach smooth and comfortable. Bringing sun hat, sunscreen, sunglasses, drinking water, and a light layer for coastal breezes is recommended since sun exposure on open sand and cliff paths can be strong. Visitors should also carry out any litter so the beach remains clean and natural.</p>
 
-    <p>Taken together, Praia da Marinha offers a memorable slice of Portugal's southern coast where dramatic geology meets sparkling ocean water. Whether you spend your time swimming in the cove, taking a boat ride along the cliffs, or walking the scenic path above, the landscape leaves a lasting impression. It stands out as one of the most iconic coastal stops in the North Zone.</p>
+        <p>Taken together, Praia da Marinha offers a memorable slice of Portugal's southern coast where dramatic geology meets sparkling ocean water. Whether you spend your time swimming in the cove, taking a boat ride along the cliffs, or walking the scenic path above, the landscape leaves a lasting impression. It stands out as one of the most iconic coastal stops in the North Zone.</p>
 
-    <a href="../north.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to North Zone</a>
+        <a href="../north.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to North Zone</a>
+      </div>
+    </div>
   </main>
 
   <!-- footer -->

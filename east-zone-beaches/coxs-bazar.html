@@ -7,29 +7,40 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <style>
-    /* detail page styling */
+    /* detail page container */
     .detail-page {
-      max-width: 1100px;
-      margin: 25px auto 40px auto;
+      max-width: 1180px;
+      margin: 25px auto 45px auto;
       padding: 0 20px;
     }
 
-    .big-beach-pic {
+    /* side-by-side grid: left picture, right content */
+    .detail-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    /* side mein sticky rehne wali picture */
+    .side-beach-pic {
       width: 100%;
-      height: 550px;
+      height: 440px;
       object-fit: cover;
       border-radius: 10px;
-      margin-bottom: 25px;
       display: block;
+      position: sticky;
+      top: 145px;
     }
 
-    .detail-page h2 {
+    .detail-content h2 {
       color: #0a5c8a;
-      margin-bottom: 15px;
+      margin-bottom: 16px;
       font-size: 30px;
+      font-weight: bold;
     }
 
-    .detail-page p {
+    .detail-content p {
       font-size: 16px;
       line-height: 1.85;
       color: #123;
@@ -41,7 +52,7 @@
     .back-link {
       display: inline-block;
       margin-top: 10px;
-      margin-bottom: 20px;
+      margin-bottom: 15px;
       padding: 10px 18px;
       background-color: #0a5c8a;
       color: white;
@@ -55,10 +66,15 @@
       color: black;
     }
 
-    /* mobile screen ke liye */
-    @media (max-width: 800px) {
-      .big-beach-pic {
-        height: 300px;
+    /* tablet aur mobile screen ke liye */
+    @media (max-width: 900px) {
+      .detail-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .side-beach-pic {
+        position: static;
+        height: 320px;
       }
     }
   </style>
@@ -95,31 +111,35 @@
     </ul>
   </nav>
 
-  <!-- bari pic aur full detail -->
+  <!-- side pic aur full detail -->
   <main class="detail-page">
-    <img src="../images/eastbeach3.jpg" alt="Cox's Bazar" class="big-beach-pic">
+    <div class="detail-layout">
+      <img src="../images/eastbeach3.jpg" alt="Cox's Bazar" class="side-beach-pic">
 
-    <h2>Cox's Bazar (Chittagong Division, Bangladesh)</h2>
+      <div class="detail-content">
+        <h2>Cox's Bazar (Chittagong Division, Bangladesh)</h2>
 
-    <p>Cox's Bazar is a major coastal town and beach destination in southeastern Bangladesh, stretching along the Bay of Bengal in the Chittagong Division. Famous for its long, continuous sandy coastline, it is one of the most popular seaside getaways in South Asia. Families, friends, and travelers visit from across the country and abroad to walk along the wide shore and enjoy sea breezes.</p>
+        <p>Cox's Bazar is a major coastal town and beach destination in southeastern Bangladesh, stretching along the Bay of Bengal in the Chittagong Division. Famous for its long, continuous sandy coastline, it is one of the most popular seaside getaways in South Asia. Families, friends, and travelers visit from across the country and abroad to walk along the wide shore and enjoy sea breezes.</p>
 
-    <p>What makes Cox's Bazar immediately noticeable is the sheer length and openness of its sandy beach. Unlike small enclosed coves, the shoreline extends for kilometers with broad stretches of sand where people can walk freely beside the waves. The long horizon creates a sense of open space that feels calm and expansive, especially during quieter hours.</p>
+        <p>What makes Cox's Bazar immediately noticeable is the sheer length and openness of its sandy beach. Unlike small enclosed coves, the shoreline extends for kilometers with broad stretches of sand where people can walk freely beside the waves. The long horizon creates a sense of open space that feels calm and expansive, especially during quieter hours.</p>
 
-    <p>Sunsets over the Bay of Bengal are a favorite highlight of spending an afternoon at Cox's Bazar. As daylight fades, the sky and wet sand often reflect warm shades of orange, gold, and soft violet across the water. Many visitors gather near popular beach access points in the late afternoon to watch the sun dip toward the horizon.</p>
+        <p>Sunsets over the Bay of Bengal are a favorite highlight of spending an afternoon at Cox's Bazar. As daylight fades, the sky and wet sand often reflect warm shades of orange, gold, and soft violet across the water. Many visitors gather near popular beach access points in the late afternoon to watch the sun dip toward the horizon.</p>
 
-    <p>Along the beachfront and nearby access points, local stalls and vendors reflect everyday coastal life. Visitors can find snacks, beverages, beach accessories, and local crafts while strolling near the shore. Popular entry spots tend to be livelier with walkers and families, while walking a bit farther down the coast reveals quieter sand.</p>
+        <p>Along the beachfront and nearby access points, local stalls and vendors reflect everyday coastal life. Visitors can find snacks, beverages, beach accessories, and local crafts while strolling near the shore. Popular entry spots tend to be livelier with walkers and families, while walking a bit farther down the coast reveals quieter sand.</p>
 
-    <p>Swimming and wading in the Bay of Bengal require caution and attention to sea conditions. Waves, currents, and sandbar shifts can create strong water movement depending on tide and weather. Staying near designated bathing zones, watching wave behavior, and avoiding deep or rough water helps keep beachgoers safe.</p>
+        <p>Swimming and wading in the Bay of Bengal require caution and attention to sea conditions. Waves, currents, and sandbar shifts can create strong water movement depending on tide and weather. Staying near designated bathing zones, watching wave behavior, and avoiding deep or rough water helps keep beachgoers safe.</p>
 
-    <p>Beyond the main beach itself, the wider Cox's Bazar area offers coastal drives and nearby spots to explore. Scenic routes along Marine Drive run parallel to the coast, linking viewpoints where hills meet the sea on one side and sandy shore stretches on the other. Nearby beaches and local markets also add variety to a multi-day stay.</p>
+        <p>Beyond the main beach itself, the wider Cox's Bazar area offers coastal drives and nearby spots to explore. Scenic routes along Marine Drive run parallel to the coast, linking viewpoints where hills meet the sea on one side and sandy shore stretches on the other. Nearby beaches and local markets also add variety to a multi-day stay.</p>
 
-    <p>Seasonal weather in Bangladesh shapes the comfort and atmosphere of a trip to Cox's Bazar. The drier, cooler months from late autumn through winter generally offer pleasant daytime temperatures, clearer skies, and easier travel. Monsoon months bring heavier rain, stronger winds, and rougher sea conditions along the coast.</p>
+        <p>Seasonal weather in Bangladesh shapes the comfort and atmosphere of a trip to Cox's Bazar. The drier, cooler months from late autumn through winter generally offer pleasant daytime temperatures, clearer skies, and easier travel. Monsoon months bring heavier rain, stronger winds, and rougher sea conditions along the coast.</p>
 
-    <p>Simple planning helps make a visit to Cox's Bazar comfortable and enjoyable. Bringing sun protection such as a hat, sunglasses, and sunscreen, along with drinking water and comfortable footwear, is helpful on open sand. Disposing of waste properly in bins keeps the long shoreline cleaner for everyone.</p>
+        <p>Simple planning helps make a visit to Cox's Bazar comfortable and enjoyable. Bringing sun protection such as a hat, sunglasses, and sunscreen, along with drinking water and comfortable footwear, is helpful on open sand. Disposing of waste properly in bins keeps the long shoreline cleaner for everyone.</p>
 
-    <p>With its expansive sandy coast, Bay of Bengal sunsets, scenic coastal roads, and welcoming seaside atmosphere, Cox's Bazar offers a classic coastal getaway. It stands out as a prominent South Asian highlight of the East Zone.</p>
+        <p>With its expansive sandy coast, Bay of Bengal sunsets, scenic coastal roads, and welcoming seaside atmosphere, Cox's Bazar offers a classic coastal getaway. It stands out as a prominent South Asian highlight of the East Zone.</p>
 
-    <a href="../east.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to East Zone</a>
+        <a href="../east.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to East Zone</a>
+      </div>
+    </div>
   </main>
 
   <!-- footer -->

@@ -7,29 +7,40 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <style>
-    /* detail page styling */
+    /* detail page container */
     .detail-page {
-      max-width: 1100px;
-      margin: 25px auto 40px auto;
+      max-width: 1180px;
+      margin: 25px auto 45px auto;
       padding: 0 20px;
     }
 
-    .big-beach-pic {
+    /* side-by-side grid: left picture, right content */
+    .detail-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    /* side mein sticky rehne wali picture */
+    .side-beach-pic {
       width: 100%;
-      height: 550px;
+      height: 440px;
       object-fit: cover;
       border-radius: 10px;
-      margin-bottom: 25px;
       display: block;
+      position: sticky;
+      top: 145px;
     }
 
-    .detail-page h2 {
+    .detail-content h2 {
       color: #0a5c8a;
-      margin-bottom: 15px;
+      margin-bottom: 16px;
       font-size: 30px;
+      font-weight: bold;
     }
 
-    .detail-page p {
+    .detail-content p {
       font-size: 16px;
       line-height: 1.85;
       color: #123;
@@ -41,7 +52,7 @@
     .back-link {
       display: inline-block;
       margin-top: 10px;
-      margin-bottom: 20px;
+      margin-bottom: 15px;
       padding: 10px 18px;
       background-color: #0a5c8a;
       color: white;
@@ -55,10 +66,15 @@
       color: black;
     }
 
-    /* choti screen ke liye */
-    @media (max-width: 800px) {
-      .big-beach-pic {
-        height: 300px;
+    /* tablet aur mobile screen ke liye */
+    @media (max-width: 900px) {
+      .detail-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .side-beach-pic {
+        position: static;
+        height: 320px;
       }
     }
   </style>
@@ -89,43 +105,47 @@
       </li>
       <li><a href="../gallery.html">Gallery</a></li>
       <li><a href="../about.html">About Us</a></li>
-      <li><a href="../gallery.html">Queries</a></li>
+      <li><a href="../queries.html">Queries</a></li>
       <li><a href="../contact.html">Contact Us</a></li>
       <li><a href="../sitemap.html">Site Map</a></li>
     </ul>
   </nav>
 
-  <!-- bari pic aur full detail -->
+  <!-- side pic aur full detail -->
   <main class="detail-page">
-    <img src="../images/northbeach1.jpg" alt="Navagio Beach" class="big-beach-pic">
+    <div class="detail-layout">
+      <img src="../images/northbeach1.jpg" alt="Navagio Beach" class="side-beach-pic">
 
-    <h2>Navagio Beach (Zakynthos, Greece)</h2>
+      <div class="detail-content">
+        <h2>Navagio Beach (Zakynthos, Greece)</h2>
 
-    <p>Navagio Beach is one of the most famous and frequently photographed beaches in the entire world. It is located on the northwestern shore of Zakynthos island in Greece, surrounded by the clear blue waters of the Ionian Sea. Many travelers also know it as Shipwreck Beach or Smugglers Cove because of the large rusty ship wreck resting openly on its white pebble and sand shore.</p>
+        <p>Navagio Beach is one of the most famous and frequently photographed beaches in the entire world. It is located on the northwestern shore of Zakynthos island in Greece, surrounded by the clear blue waters of the Ionian Sea. Many travelers also know it as Shipwreck Beach or Smugglers Cove because of the large rusty ship wreck resting openly on its white pebble and sand shore.</p>
 
-    <p>The history behind the ship adds a memorable story to the natural beauty of the coast. According to local accounts, the vessel named MV Panagiotis ran aground in the early 1980s during rough sea conditions while carrying contraband cargo. Over the decades, sea salt, sunlight, and ocean spray weathered the metal hull, turning it into a dramatic landmark that contrasts sharply against the bright white sand and turquoise water.</p>
+        <p>The history behind the ship adds a memorable story to the natural beauty of the coast. According to local accounts, the vessel named MV Panagiotis ran aground in the early 1980s during rough sea conditions while carrying contraband cargo. Over the decades, sea salt, sunlight, and ocean spray weathered the metal hull, turning it into a dramatic landmark that contrasts sharply against the bright white sand and turquoise water.</p>
 
-    <p>What makes Navagio Beach visually unforgettable is the way nature encloses the shoreline. Towering vertical white limestone cliffs rise high above the beach on every side, creating a sheltered cove that feels tucked away from the rest of the world. Because the cliffs drop sharply into the sea, the water shifts from pale milky blue near the shallow edge to deep vibrant turquoise a few meters offshore.</p>
+        <p>What makes Navagio Beach visually unforgettable is the way nature encloses the shoreline. Towering vertical white limestone cliffs rise high above the beach on every side, creating a sheltered cove that feels tucked away from the rest of the world. Because the cliffs drop sharply into the sea, the water shifts from pale milky blue near the shallow edge to deep vibrant turquoise a few meters offshore.</p>
 
-    <p>Unlike city beaches with promenades and road access right up to the sand, Navagio Beach cannot be reached by car or on foot along the coast. Visitors travel there by boat tours departing from nearby harbors such as Porto Vromi, Agios Nikolaos, and Zakynthos Town. Boat rides along the coastline are part of the experience itself, passing rocky headlands, sea caves, and steep cliff walls before arriving at the cove.</p>
+        <p>Unlike city beaches with promenades and road access right up to the sand, Navagio Beach cannot be reached by car or on foot along the coast. Visitors travel there by boat tours departing from nearby harbors such as Porto Vromi, Agios Nikolaos, and Zakynthos Town. Boat rides along the coastline are part of the experience itself, passing rocky headlands, sea caves, and steep cliff walls before arriving at the cove.</p>
 
-    <p>Another popular way people experience Navagio Beach is from the cliffside viewing platform located high above the cove. From the top overlook, visitors get a wide bird's-eye view of the entire bay, the curve of the white shore, the shipwreck in the middle, and small boats floating on bright blue water. Photographers especially love this angle during bright daylight when sunlight illuminates the water colors.</p>
+        <p>Another popular way people experience Navagio Beach is from the cliffside viewing platform located high above the cove. From the top overlook, visitors get a wide bird's-eye view of the entire bay, the curve of the white shore, the shipwreck in the middle, and small boats floating on bright blue water. Photographers especially love this angle during bright daylight when sunlight illuminates the water colors.</p>
 
-    <p>The shoreline itself is made up of fine white pebbles, crushed shell fragments, and smooth stones rather than soft powdery sand in every spot. Walking barefoot can feel firm or uneven near the water line, so bringing beach shoes or sandals is often helpful. The water depth increases fairly quickly once you step past the shallow edge, so swimmers always need to pay attention to waves and boat traffic.</p>
+        <p>The shoreline itself is made up of fine white pebbles, crushed shell fragments, and smooth stones rather than soft powdery sand in every spot. Walking barefoot can feel firm or uneven near the water line, so bringing beach shoes or sandals is often helpful. The water depth increases fairly quickly once you step past the shallow edge, so swimmers always need to pay attention to waves and boat traffic.</p>
 
-    <p>Weather and sea conditions play a big role in visiting Navagio Beach safely and comfortably. The summer months from May through September generally offer warm temperatures, plenty of sunshine, and calmer sea days for boat excursions. However, strong winds or rough waves in the Ionian Sea can occasionally cause boat trips to be delayed or suspended for passenger safety.</p>
+        <p>Weather and sea conditions play a big role in visiting Navagio Beach safely and comfortably. The summer months from May through September generally offer warm temperatures, plenty of sunshine, and calmer sea days for boat excursions. However, strong winds or rough waves in the Ionian Sea can occasionally cause boat trips to be delayed or suspended for passenger safety.</p>
 
-    <p>Crowds are another important factor to keep in mind during peak summer travel. Because Navagio Beach is world-famous, excursion boats arrive regularly throughout the day, making the small cove busy during mid-morning and early afternoon. Booking an early morning boat departure often gives visitors a quieter atmosphere and better light for photos before larger groups arrive.</p>
+        <p>Crowds are another important factor to keep in mind during peak summer travel. Because Navagio Beach is world-famous, excursion boats arrive regularly throughout the day, making the small cove busy during mid-morning and early afternoon. Booking an early morning boat departure often gives visitors a quieter atmosphere and better light for photos before larger groups arrive.</p>
 
-    <p>Safety and environmental protection are closely watched around steep cliffs and coastal coves. Falling rocks and cliff erosion can happen near limestone formations, and local authorities sometimes enforce safety rules or restrict access to certain areas near the cliff base. Visitors should always follow safety signs, listen to boat captains and local guides, and avoid climbing unstable rock edges.</p>
+        <p>Safety and environmental protection are closely watched around steep cliffs and coastal coves. Falling rocks and cliff erosion can happen near limestone formations, and local authorities sometimes enforce safety rules or restrict access to certain areas near the cliff base. Visitors should always follow safety signs, listen to boat captains and local guides, and avoid climbing unstable rock edges.</p>
 
-    <p>Because there are no shops, restaurants, or shade structures directly on the beach itself, planning ahead makes the trip much smoother. Travelers should carry drinking water, sun protection such as a hat and sunscreen, a light cover-up, and basic essentials in a waterproof bag. Keeping the beach clean by taking all trash back on the boat helps preserve this special coastline for future visitors.</p>
+        <p>Because there are no shops, restaurants, or shade structures directly on the beach itself, planning ahead makes the trip much smoother. Travelers should carry drinking water, sun protection such as a hat and sunscreen, a light cover-up, and basic essentials in a waterproof bag. Keeping the beach clean by taking all trash back on the boat helps preserve this special coastline for future visitors.</p>
 
-    <p>Beyond the beach itself, the wider island of Zakynthos offers plenty more for coastal explorers. Nearby blue caves along the northern coast feature glowing reflections on cave walls and clear water ideal for boat viewing. Traditional Greek villages, olive groves, and coastal tavernas across the island give visitors a chance to enjoy local food and island life alongside their beach day.</p>
+        <p>Beyond the beach itself, the wider island of Zakynthos offers plenty more for coastal explorers. Nearby blue caves along the northern coast feature glowing reflections on cave walls and clear water ideal for boat viewing. Traditional Greek villages, olive groves, and coastal tavernas across the island give visitors a chance to enjoy local food and island life alongside their beach day.</p>
 
-    <p>Whether admired from a boat gently bobbing in the cove or viewed from high above on the limestone cliffs, Navagio Beach leaves a lasting impression. Its mix of dramatic geology, bright Ionian waters, and the quiet story of an old shipwreck makes it a standout destination in the North Zone. For anyone exploring famous beaches around the world, it remains one of the most memorable sights in Europe.</p>
+        <p>Whether admired from a boat gently bobbing in the cove or viewed from high above on the limestone cliffs, Navagio Beach leaves a lasting impression. Its mix of dramatic geology, bright Ionian waters, and the quiet story of an old shipwreck makes it a standout destination in the North Zone. For anyone exploring famous beaches around the world, it remains one of the most memorable sights in Europe.</p>
 
-    <a href="../north.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to North Zone</a>
+        <a href="../north.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to North Zone</a>
+      </div>
+    </div>
   </main>
 
   <!-- footer -->
