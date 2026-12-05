@@ -134,15 +134,17 @@
         <h3><i class="fa-solid fa-paper-plane"></i> Submit Your Query</h3>
         <p class="form-note">Fill in your details below and our coastal guide team will get back to you.</p>
 
-        <form id="queryForm" action="#" method="post">
+        <form id="queryForm" action="#" method="post" novalidate>
           <div class="form-group">
             <label for="visitorName">Full Name *</label>
             <input type="text" id="visitorName" name="visitorName" placeholder="Enter your full name" required>
+            <small id="visitorNameError"></small>
           </div>
 
           <div class="form-group">
             <label for="visitorEmail">Email Address *</label>
             <input type="email" id="visitorEmail" name="visitorEmail" placeholder="Enter your email address" required>
+           <small id="visitorEmailError"></small>
           </div>
 
           <div class="form-group">
@@ -155,6 +157,7 @@
               <option value="West Zone">West Zone</option>
               <option value="General">General / All Zones</option>
             </select>
+            <small id="zoneSelectError"></small>
           </div>
 
           <div class="form-group">
@@ -167,11 +170,13 @@
               <option value="Suggest a Beach">Suggest a Beach</option>
               <option value="Other Question">Other Question</option>
             </select>
+            <small id="queryTopicError"></small>
           </div>
 
           <div class="form-group">
             <label for="queryMessage">Your Question / Message *</label>
             <textarea id="queryMessage" name="queryMessage" rows="5" placeholder="Write your beach or travel query here..." required></textarea>
+           <small id="queryMessageError"></small>
           </div>
 
           <div class="form-actions">
@@ -266,7 +271,7 @@
       Welcome to Beauty Of Beaches &nbsp;|&nbsp; North, South, East &amp; West Coastal Guide &nbsp;|&nbsp; Date, Time &amp; Geolocation will display here via JavaScript
     </p>
   </div>
-
+<script src="./js/queries.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

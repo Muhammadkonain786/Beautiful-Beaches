@@ -7,6 +7,14 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="contact.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    small {
+    display: block;
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+}
+  </style>
 </head>
 <body>
 
@@ -115,32 +123,37 @@
         <h3><i class="fa-solid fa-envelope-open-text"></i> Send a Message</h3>
         <p class="form-note">Please enter accurate details so we can reply smoothly.</p>
 
-        <form id="contactForm" action="#" method="post">
+        <form id="contactForm" action="#" method="post" novalidate >
           <div class="form-row-two">
             <div class="form-group">
               <label for="contactName">Your Name *</label>
               <input type="text" id="contactName" name="contactName" placeholder="Enter your name" required>
+              <small id="nameError"></small>
             </div>
 
             <div class="form-group">
               <label for="contactEmail">Email Address *</label>
               <input type="email" id="contactEmail" name="contactEmail" placeholder="you@example.com" required>
+              <small id="emailError"></small>
             </div>
           </div>
 
           <div class="form-group">
             <label for="contactPhone">Phone Number (Optional)</label>
-            <input type="tel" id="contactPhone" name="contactPhone" placeholder="+92 3XX XXXXXXX">
+            <input type="tel" id="contactPhone" name="contactPhone" placeholder="03XXXXXXXXX">
+            <small id="phoneError"></small>
           </div>
 
           <div class="form-group">
             <label for="contactSubject">Subject *</label>
             <input type="text" id="contactSubject" name="contactSubject" placeholder="e.g., Beach Guide Feedback or Partnership" required>
+            <small id="subjectError"></small>
           </div>
 
           <div class="form-group">
             <label for="contactMessage">Message *</label>
             <textarea id="contactMessage" name="contactMessage" rows="5" placeholder="Write your message here..." required></textarea>
+            <small id="messageError"></small>
           </div>
 
           <div class="form-actions">
@@ -224,7 +237,7 @@
       Welcome to Beauty Of Beaches &nbsp;|&nbsp; North, South, East &amp; West Coastal Guide &nbsp;|&nbsp; Date, Time &amp; Geolocation will display here via JavaScript
     </p>
   </div>
-
+<script src="./js/contact.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

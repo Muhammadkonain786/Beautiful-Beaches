@@ -261,3 +261,16 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+
+
+
+#nameError,
+#emailError {
+    display: block;
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+    min-height: 18px;
+}
