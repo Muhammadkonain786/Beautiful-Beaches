@@ -221,3 +221,12 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Form validation error messages */
+.form-group small {
+    display: block;
+    color: #dc3545 !important;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 5px;
+}
