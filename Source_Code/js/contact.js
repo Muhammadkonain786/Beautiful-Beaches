@@ -82,8 +82,6 @@ if (form) {
 alert("Your query has been submitted successfully!");
 form.reset();
 
-            // Form successfully validated
-            // Yahan baad mein form submit karne ka code add kar sakte hain.
         } else {
             console.log("Form Invalid");
         }
