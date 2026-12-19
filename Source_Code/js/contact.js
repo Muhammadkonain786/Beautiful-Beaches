@@ -80,7 +80,7 @@ if (form) {
             message.length >= 10 && message.length <= 500
         ) {
 alert("Your query has been submitted successfully!");
-queryForm.reset();
+form.reset();
 
             // Form successfully validated
             // Yahan baad mein form submit karne ka code add kar sakte hain.
